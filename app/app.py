@@ -5,7 +5,7 @@ import os
 app = Flask(__name__)
 
 APP_NAME = "DevOps Health Monitor"
-APP_VERSION = os.getenv("APP_VERSION", "1.0.0")
+APP_VERSION = os.getenv("APP_VERSION", "1.1.0")
 
 
 @app.route("/")

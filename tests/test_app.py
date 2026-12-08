@@ -19,7 +19,7 @@ def test_home_endpoint(client):
     data = response.get_json()
 
     assert data["application"] == "DevOps Health Monitor"
-    assert data["version"] == "1.0.0"
+    assert data["version"] == "1.1.0"
 
 
 def test_health_endpoint(client):
@@ -39,4 +39,4 @@ def test_version_endpoint(client):
 
     data = response.get_json()
 
-    assert data["version"] == "1.0.0"
+    assert data["version"] == "1.1.0"

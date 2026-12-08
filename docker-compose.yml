@@ -5,13 +5,13 @@ services:
       context: .
       dockerfile: Dockerfile
 
-    image: devops-python-app:1.0
+    image: devops-python-app:1.1.0
 
     ports:
       - "5000:5000"
 
     environment:
-      APP_VERSION: "1.0.0"
+      APP_VERSION: "1.1.0"
 
     restart: unless-stopped
 
