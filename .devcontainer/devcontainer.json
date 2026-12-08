@@ -1,7 +1,10 @@
 
 {
   "name": "DevOps Python Environment",
-  "image": "mcr.microsoft.com/devcontainers/python:1-3.14-bookworm",
+  "image": "mcr.microsoft.com/devcontainers/python:3.14-bookworm",
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:4": {}
+  },
   "customizations": {
     "vscode": {
       "extensions": [
